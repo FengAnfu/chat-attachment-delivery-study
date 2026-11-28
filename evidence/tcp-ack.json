@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "three_complete_packets_cross_checked_against_capture": true,
+    "same_connection_opposite_ack_direction": true,
+    "all_three_directly_labeled_by_device": true,
+    "nonempty_outbound_data_observed_between_reverse_acks": true,
+    "earlier_cumulative_ack_equals_data_start": true,
+    "later_cumulative_ack_equals_data_end_exclusive": true,
+    "cumulative_ack_advance_equals_observed_payload_length": true
+  },
+  "trace": [
+    {
+      "direction": "inbound",
+      "tcp_flags_hex": "0x10",
+      "ack": "A"
+    },
+    {
+      "direction": "outbound",
+      "tcp_flags_hex": "0x18",
+      "seq": "A",
+      "payload_end_exclusive": "B"
+    },
+    {
+      "direction": "inbound",
+      "tcp_flags_hex": "0x10",
+      "ack": "B"
+    }
+  ],
+  "private_transcript_hmac_sha256": "b6b714f63d0463ae66c4b8093ef9dd571fcdee718b87dbe27e0f443696998b71"
+}

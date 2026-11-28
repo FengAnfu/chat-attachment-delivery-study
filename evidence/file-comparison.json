@@ -1,0 +1,11 @@
+{
+  "algorithm": "HMAC-SHA256",
+  "control_source_tag": "3c02e24a69a3c48035d04c85dda0786c841611556c6a33368869d680b67fa03b",
+  "control_return_tag": "3c02e24a69a3c48035d04c85dda0786c841611556c6a33368869d680b67fa03b",
+  "checks": {
+    "control_and_return_byte_for_byte_equal": true,
+    "control_and_return_hmac_equal": true,
+    "test_and_control_equal_length": true,
+    "test_and_control_identical_content": false
+  }
+}

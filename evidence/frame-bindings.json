@@ -1,0 +1,9 @@
+{
+  "algorithm": "HMAC-SHA256",
+  "domain": "source-frame-v1 followed by one null byte and the original PNG bytes",
+  "source_frame_tags": {
+    "sender": "3d887d9d988a4ce27425fe8fe0c1fb69bcbf945a02933f96455b47fe601ea17e",
+    "receiver": "016da7e1cf249b6b611cfdf830ac233277ea07aee05f352ef1a92b19ad116088"
+  },
+  "figure_sha256": "de1be67b1f53faeee5623e3890abdfed1759e057ef5860e413feda20f03038be"
+}
