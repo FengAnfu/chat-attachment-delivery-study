@@ -1,0 +1,7 @@
+{
+  "visible_pdf_icons": {
+    "sender": 4,
+    "receiver": 2
+  },
+  "method": "Count same-style visible PDF icons in the original full-width conversation area between round markers. Match red connected components against a confirmed PDF icon using proportions, normalized silhouette, and internal lettering."
+}
